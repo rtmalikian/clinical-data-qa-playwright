@@ -1,0 +1,6 @@
+{"testName": "recon: total_charge matches", "verdict": "data_drift", "decision": "accepted", "reviewer": "qa-lead", "ts": "2026-12-19T15:04:00Z"}
+{"testName": "dashboard shows total encounters", "verdict": "ui_regression", "decision": "accepted", "reviewer": "qa-lead", "ts": "2026-12-19T15:06:00Z"}
+{"testName": "dashboard loads", "verdict": "flake", "decision": "accepted", "reviewer": "qa-lead", "ts": "2026-12-19T15:09:00Z"}
+{"testName": "facility filter", "verdict": "ui_regression", "decision": "rejected", "correctedClass": "flake", "reviewer": "qa-lead", "ts": "2026-12-19T15:11:00Z"}
+{"testName": "recon: checksums equal", "verdict": "data_drift", "decision": "accepted", "reviewer": "qa-lead", "ts": "2026-12-19T15:14:00Z"}
+{"testName": "avg LOS card", "verdict": "ui_regression", "decision": "accepted", "reviewer": "qa-lead", "ts": "2026-12-19T15:16:00Z"}
